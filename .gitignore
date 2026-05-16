@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+
+*.xlsx
+*.xls
+*.sqlite
+*.db
+
+Comparison/
+Comparison_Plots/
